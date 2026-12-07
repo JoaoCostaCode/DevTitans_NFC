@@ -41,6 +41,13 @@ import android.content.pm.PackageManager.NameNotFoundException;
 import android.content.pm.PackageManager.ResolveInfoFlags;
 import android.content.pm.ResolveInfo;
 import android.content.res.Resources.NotFoundException;
+
+// import para acesso a lanterna 
+
+import android.hardware.camera2.CameraAccessException;
+import android.hardware.camera2.CameraCharacteristics;
+import android.hardware.camera2.CameraManager;
+
 import android.net.Uri;
 import android.nfc.INfcOemExtensionCallback;
 import android.nfc.NdefMessage;
